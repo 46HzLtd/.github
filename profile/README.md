@@ -1,6 +1,8 @@
+<p>
 <a href="https://46hz.co.kr">
   <img src="https://raw.githubusercontent.com/46HzLtd/.github/main/profile/images/banner.webp" width="100%" alt="46Hz. 밤 위로 일곱 줄의 물결이 흐르고, 가장 밝은 일곱 번째 물결이 편지에 닿아요. 편지에는 “조용한 목소리도 누군가에게 닿도록”이라고 적혀 있어요.">
 </a>
+</p>
 
 유한회사 사십육헤르쯔는 사람의 안녕을 위해 소프트웨어를 만들고 서비스를 운영하는 회사예요.
 
